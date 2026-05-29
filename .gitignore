@@ -1,0 +1,12 @@
+```text
+# Fichiers de configuration IntelliJ
+.idea/
+*.iml
+
+# Dossiers de compilation
+out/
+target/
+*.class
+
+# Pour autoriser explicitement le JAR à être uploadé sur GitHub
+!Progetto.jar

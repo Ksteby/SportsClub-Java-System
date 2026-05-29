@@ -1,0 +1,8 @@
+ New member added : Steby Kemo (kemosteby@gmail.com)
+ New member added : Mario Rossi (mario@email.com)
+ New member added : Luigi Verdi (luigi@email.com)
+ New member added : Luca Cavallo (luca@email.com)
+[AUTO] Member removed : Luigi Verdi (luigi@email.com)
+Action : Mario registered for Tennis.
+Action : Mario canceled his registration for Tennis.
+Action : Mario registered for Handball.
